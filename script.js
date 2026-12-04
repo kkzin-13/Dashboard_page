@@ -1,0 +1,1 @@
+document.querySelector('#period').addEventListener('click',()=>alert('Demonstração: filtro de período pode ser conectado a dados reais.'));document.querySelector('#seeAll').addEventListener('click',()=>alert('Esta versão apresenta três atividades fictícias.'));
